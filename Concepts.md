@@ -164,7 +164,7 @@ in a different namespace. Here is an example in React again:
 
 ```js
 onClick() {
-  this.props.ctx.endTurn();
+  this.props.ctx.events.endTurn();
 }
 ```
 
